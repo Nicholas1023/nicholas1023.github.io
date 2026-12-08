@@ -1,6 +1,6 @@
 const index = [
     {
-        "keyword": ["about", "homepage", "achievements"],
+        "keyword": ["about", "homepage"],
         "url": "/"
     },
     {
@@ -10,6 +10,10 @@ const index = [
     {
         "keyword": ["datasheet", "documentation", "docs", "guide", "download", "compiled" , "app", "release", "packaged"],
         "url": "/releases.html"
+    },
+    {
+        "keyword": ["certificate", "credential", "badge", "achievement"],
+        "url": "/credentials.html"
     }
 ]
 
