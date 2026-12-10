@@ -19,9 +19,9 @@ html {
 }
 
 body {
-    display: flex;
-    flex-direction: column;
-    height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
 }
 
 main {
@@ -153,6 +153,7 @@ footer * {
 button {
   border: none;
   font-size: large;
+  font-family: 'Lexend', system-ui, sans-serif;
   margin-left: 5px;
   cursor: pointer;
 }
@@ -189,7 +190,7 @@ form input {
   align-items: center;
 }
 
-.project, span, .certificate {
+.project, span, .year-dropdown, .certificate, .year-content {
   background-color: rgba(0, 0, 0, 0.4);
   padding: 5px;
   border-radius: 16px;
@@ -218,6 +219,7 @@ span {
   flex-direction: row;
   align-items: stretch;
   width: 80dvw;
+  margin: 0;
   justify-content: center;
 }
 
@@ -226,6 +228,8 @@ span {
   flex-direction: column;
   align-items: center;
   width: 50%;
+  background-color: #191f23;
+  border-radius: 6px;
 }
 
 .certificate h3 {
@@ -242,6 +246,28 @@ a svg, h4, ul {
 
 h2 svg {
   font-size: 1rem;
+}
+
+.year-content {
+  display: none;
+}
+
+.year-dropdown {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.dropdown-button {
+  background-color: rgba(0, 0, 0, 0);
+  width: 80%;
+}
+
+.year-dropdown {
+  padding: 1rem;
+  margin: 0;
 }
 
 @media (max-width: 600px) {
