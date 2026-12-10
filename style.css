@@ -230,6 +230,7 @@ span {
   width: 50%;
   background-color: #191f23;
   border-radius: 6px;
+  margin: 5px;
 }
 
 .certificate h3 {
@@ -250,6 +251,7 @@ h2 svg {
 
 .year-content {
   display: none;
+  margin: 5px;
 }
 
 .year-dropdown {
