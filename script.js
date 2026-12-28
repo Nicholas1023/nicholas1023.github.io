@@ -27,7 +27,7 @@ function search() {
     );
 
     try {
-        window.location.href = `https://nicholaslim.me${redirect[0].url}`;
+        window.location.href = `https://nicholas1023.github.io${redirect[0].url}`;
     } catch (error) {
         document.getElementById("notFound").style.display = "inline-block";
     }
